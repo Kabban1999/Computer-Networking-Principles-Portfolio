@@ -8,5 +8,7 @@ Identify appropriate cabling media, connectors, and installation standards.
 2. Match connectors and transceivers to the endpoint equipment.
 3. Test and label cable runs for maintainability.
 
+![Network cabling lab evidence](../assets/screenshots/08-cabling.png)
+
 ## Takeaway
 Physical-layer design affects reliability, performance, and the cost of future changes.

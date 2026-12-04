@@ -8,5 +8,7 @@ Apply core TCP IP protocol knowledge to network operations.
 2. Verify expected addressing, ports, and transport behavior.
 3. Use protocol evidence to guide troubleshooting.
 
+![Core protocols lab evidence](../assets/screenshots/11-core-protocols.png)
+
 ## Takeaway
 Protocol fluency connects packet-level behavior to real user-impacting issues.

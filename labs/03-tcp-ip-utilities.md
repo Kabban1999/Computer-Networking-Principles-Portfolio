@@ -8,5 +8,7 @@ Use TCP IP troubleshooting utilities to validate host configuration and connecti
 2. Test name resolution and reachability.
 3. Trace failures to the correct layer or network boundary.
 
+![TCP IP utilities lab evidence](../assets/screenshots/03-tcpip-utilities.png)
+
 ## Takeaway
 Methodical troubleshooting reduces guesswork by checking one dependency at a time.

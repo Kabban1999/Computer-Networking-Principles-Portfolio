@@ -8,5 +8,7 @@ Relate TCP IP protocols to application, transport, and network behavior.
 2. Compare connection-oriented and connectionless transport.
 3. Use observed behavior to isolate connectivity issues.
 
+![TCP IP protocols lab evidence](../assets/screenshots/05-tcpip-protocols.png)
+
 ## Takeaway
 Knowing protocol roles makes it easier to separate an application problem from a network problem.
